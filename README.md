@@ -26,8 +26,10 @@ Mettez Hot Stuff.csv et Hot 100 Audio Features.csv dans un dossier data/ à la r
 6. Comparaison des modèles à protocole égal
 7. Rapport
 
-   
 **Groupe**
+
 Eline Adam
+
 Naïs Simond
+
 Zélie Vandendaele
